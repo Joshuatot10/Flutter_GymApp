@@ -1,0 +1,28 @@
+[debug] [2026-05-06T13:16:38.267Z] ----------------------------------------------------------------------
+[debug] [2026-05-06T13:16:38.270Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Joshua\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js projects:create aizen-sole-sento-2026 --json
+[debug] [2026-05-06T13:16:38.271Z] CLI Version:   15.16.0
+[debug] [2026-05-06T13:16:38.271Z] Platform:      win32
+[debug] [2026-05-06T13:16:38.271Z] Node Version:  v22.18.0
+[debug] [2026-05-06T13:16:38.271Z] Time:          Wed May 06 2026 21:16:38 GMT+0800 (Philippine Standard Time)
+[debug] [2026-05-06T13:16:38.271Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-05-06T13:16:38.277Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-05-06T13:16:38.277Z] > authorizing via signed-in user (joshuamarkmarpuri18@gmail.com)
+[debug] [2026-05-06T13:16:38.280Z] Checked if tokens are valid: true, expires at: 1778076070193
+[debug] [2026-05-06T13:16:38.280Z] Checked if tokens are valid: true, expires at: 1778076070193
+[debug] [2026-05-06T13:16:38.281Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2026-05-06T13:16:38.281Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"aizen-sole-sento-2026","name":"aizen-sole-sento-2026"}
+[debug] [2026-05-06T13:16:39.472Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2026-05-06T13:16:39.473Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.6318846736647695502"}
+[debug] [2026-05-06T13:16:39.474Z] Checked if tokens are valid: true, expires at: 1778076070193
+[debug] [2026-05-06T13:16:39.474Z] Checked if tokens are valid: true, expires at: 1778076070193
+[debug] [2026-05-06T13:16:39.474Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6318846736647695502 [none]
+[debug] [2026-05-06T13:16:40.361Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6318846736647695502 200
+[debug] [2026-05-06T13:16:40.361Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6318846736647695502 {"name":"operations/create_project.global.6318846736647695502","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","ready":true},"done":true,"error":{"code":9,"message":"Callers must accept Terms of Service","details":[{"@type":"type.googleapis.com/google.rpc.PreconditionFailure","violations":[{"type":"TOS","subject":"cloud","description":"Callers must accept Terms of Service"}]}]}}
+[debug] [2026-05-06T13:16:40.364Z] FirebaseError: Callers must accept Terms of Service
+    at OperationPoller.poll (C:\Users\Joshua\AppData\Roaming\npm\node_modules\firebase-tools\lib\operation-poller.js:25:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createCloudProject (C:\Users\Joshua\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:237:29)
+    at async createFirebaseProjectAndLog (C:\Users\Joshua\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:102:9)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
